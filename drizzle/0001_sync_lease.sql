@@ -1,0 +1,1 @@
+ALTER TABLE "items" ADD COLUMN "sync_lock_until" timestamp with time zone;
