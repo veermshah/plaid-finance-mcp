@@ -1,5 +1,9 @@
 # plaid-finance-mcp
 
+[![plaid-finance-mcp demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 24-second demo](media/demo.mp4)
+
 A self-hosted, **read-only** personal finance [MCP](https://modelcontextprotocol.io) server. It connects one bank (a checking account and a credit card) and, optionally, one brokerage through [Plaid](https://plaid.com), keeps a synced copy in Postgres, and lets Claude (or any MCP client you allow) answer questions like "how am I doing this month?", "what subscriptions went up?" or "what is my allocation?".
 
 It is a single-user app: you deploy your own instance, and only the one Google account you configure can sign in.
